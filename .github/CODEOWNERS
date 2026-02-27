@@ -1,0 +1,22 @@
+# Default owner for the entire repository
+* @PDinHD
+
+# Source code
+/src/ @PDinHD
+
+# Build and package metadata
+/package.json @PDinHD
+/package-lock.json @PDinHD
+/tsconfig.json @PDinHD
+/eslint.config.mjs @PDinHD
+/.prettierrc.json @PDinHD
+
+# CI/CD and repository automation
+/.github/workflows/ @PDinHD
+
+# Documentation and governance
+/README.md @PDinHD
+/CHANGELOG.md @PDinHD
+/BRANCH_PROTECTION.md @PDinHD
+/.github/ISSUE_TEMPLATE/ @PDinHD
+/.github/PULL_REQUEST_TEMPLATE.md @PDinHD
